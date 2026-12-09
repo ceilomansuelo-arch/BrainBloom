@@ -1,0 +1,6 @@
+{
+  "name": "BrainBloom",
+  "description": "Play, learn, and watch — a joyful mobile-first learning app for kids aged 3 to 7.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
